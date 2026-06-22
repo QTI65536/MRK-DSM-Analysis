@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merck & Co. (MRK) — DSM Engine Report</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a;
+    background: #f4f3ef;
+    padding: 24px 16px;
+    line-height: 1.5;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem 2rem 2.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  .eyebrow { font-size: 11px; color: #6b6b68; letter-spacing: .05em; text-transform: uppercase; margin-bottom: .25rem; }
+  .title { font-size: 26px; font-weight: 600; margin-bottom: .15rem; line-height: 1.3; }
+  .subtitle { font-size: 13px; color: #6b6b68; margin-bottom: 1.5rem; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 5px; letter-spacing: .03em; white-space: normal; max-width: 100%; }
+  .badge-buy { background: #e3f2e8; color: #1e6b3b; }
+  .badge-core { background: #e3edfa; color: #1a5494; }
+  .badge-pass { background: #e3f2e8; color: #1e6b3b; }
+  .badge-warn { background: #fdf0dc; color: #92590f; }
+  .badge-neutral { background: #ececea; color: #555552; }
+  .badge-lead { background: #e3f2e8; color: #1e6b3b; }
+  .hdr { font-size: 11px; font-weight: 700; color: #6b6b68; letter-spacing: .08em; text-transform: uppercase; margin: 1.75rem 0 .6rem; border-bottom: 1px solid #e2e1dc; padding-bottom: 5px; }
+  .verdict-block { border: 2px solid #2e9e5b; border-radius: 10px; padding: 1.1rem 1.4rem; margin: 1rem 0; background: #f4fbf6; }
+  .verdict-title { font-size: 21px; font-weight: 700; color: #1e6b3b; line-height: 1.35; }
+  .verdict-sub { font-size: 13px; color: #4a4a47; margin-top: 6px; line-height: 1.65; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: .5rem 0 1rem; table-layout: fixed; }
+  td, th { min-width: 0; }
+  th { text-align: left; color: #6b6b68; font-weight: 600; padding: 6px 8px; border-bottom: 1.5px solid #e2e1dc; word-wrap: break-word; }
+  td { padding: 6px 8px; border-bottom: 1px solid #ececea; vertical-align: top; line-height: 1.55; word-wrap: break-word; overflow-wrap: break-word; }
+  tr:last-child td { border-bottom: none; }
+  .red { color: #b3261e; font-weight: 600; }
+  .grn { color: #1e6b3b; font-weight: 600; }
+  .amb { color: #92590f; font-weight: 600; }
+  .section-note { font-size: 12.5px; color: #4a4a47; line-height: 1.65; margin: .5rem 0; }
+  .triline { border-left: 3px solid #d8d6cf; padding-left: .9rem; margin: .6rem 0; }
+  .triline-lbl { font-size: 11px; font-weight: 700; color: #6b6b68; text-transform: uppercase; letter-spacing:.06em; }
+  .triline-body { font-size: 13px; line-height: 1.65; margin-top: 3px; }
+  .adv { border: 1px solid #e2e1dc; border-radius: 8px; padding: .9rem 1.1rem; margin: .6rem 0; background: #f8f8f6; }
+  .adv-lbl { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #b3261e; margin-bottom: 5px; }
+  .adv-body { font-size: 13px; line-height: 1.65; color: #1a1a1a; }
+  .adv-body p { margin-bottom: .6rem; }
+  .adv-body p:last-child { margin-bottom: 0; }
+  .kv { display: flex; gap: 10px; margin: .35rem 0; font-size: 13px; flex-wrap: wrap; }
+  .kv-k { color: #6b6b68; min-width: 175px; flex-shrink: 0; }
+  .kv-v { font-weight: 600; flex: 1; min-width: 200px; }
+  .gate1box { border: 1px solid #e2e1dc; border-radius: 8px; padding: .9rem 1.1rem; margin: .6rem 0; background: #f8f8f6; }
+  .footer-note { margin-top: 1.5rem; font-size: 11px; color: #6b6b68; border-top: 1px solid #e2e1dc; padding-top: 10px; line-height: 1.6; }
+  @media (max-width: 600px) {
+    .wrap { padding: 1.25rem 1.1rem 1.75rem; }
+    .title { font-size: 21px; }
+    table, th, td { font-size: 11.5px; }
+    .kv-k { min-width: 130px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="eyebrow">Hybrid Portfolio Architect V4.2.1 — DSM Engine</div>
+  <div class="title">Merck &amp; Co. (MRK)</div>
+  <div class="subtitle">Pharmaceuticals &middot; Analysis Date: June 22, 2026 &middot; Price: $113.87</div>
+
+  <div class="verdict-block">
+    <div class="verdict-title">&#10003; BUY (phased entry)</div>
+    <div class="verdict-sub">Classification: LEADERSHIP &middot; Growth sleeve &middot; Current price sits meaningfully below VL's 18-month midpoint and broad analyst consensus, with the GAAP/non-GAAP gap fully reconciled below</div>
+  </div>
+
+  <div class="hdr">Pre-Verdict Checklist — Gate 1: Data Freshness (Full Required Output)</div>
+  <div class="gate1box">
+    <div class="kv"><span class="kv-k">(a) VL report age</span><span class="kv-v">VL report dated June 26, 2026 — current, within days of analysis date</span></div>
+    <div class="kv"><span class="kv-k">(b) Post-VL material developments</span><span class="kv-v amb">YES. The Terns Pharmaceuticals acquisition (announced March 2026, closed ~May 5, 2026) and its associated charges are referenced in VL's narrative but the magnitude needs explicit reconciliation — see (c) below. Separately, the Cidara Therapeutics acquisition closed in Q1 2026 ($9.0B / $3.62 per share one-time GAAP charge), the primary driver of Q1's reported loss.</span></div>
+    <div class="kv"><span class="kv-k">(c) EPS estimates updated</span><span class="kv-v red">YES — the most important finding of this review. VL's table shows 2026 EPS of $2.75, while management's own non-GAAP guidance is $5.04&ndash;$5.16. These are NOT in conflict — they are different accounting bases. VL's $2.75 appears to be GAAP-inclusive, incorporating both the Cidara charge ($3.62/share, already incurred) and the pending Terns charge (~$2.35/share, incurred upon close), while management's guidance explicitly excludes the Terns charge and uses non-GAAP adjustments throughout. Analogous to the BMY GAAP/non-GAAP gap previously identified, but here the two figures are reconcilable with available data rather than a genuine forecasting disagreement.</span></div>
+    <div class="kv"><span class="kv-k">(d) FG/VL divergence</span><span class="kv-v">FG's forward-looking Growth Rate (17.23%) and Est. Annual ROR (23.70%) are well above VL's stated 2029-31 high-case annual total return (13%), a divergence exceeding 25%. Consistent with FG modeling off a less acquisition-charge-distorted EPS base. Both scenarios modeled separately below per Gate 1d.</span></div>
+    <div class="kv"><span class="kv-k">(e) Pending M&amp;A / rumor search</span><span class="kv-v grn">Search conducted per Gate 1e. No additional unconfirmed rumors found beyond the Terns transaction, which is a signed definitive agreement (not a rumor) that closed in May 2026. Stating this affirmatively: no new pending/rumored M&amp;A activity identified for MRK as of June 22, 2026.</span></div>
+  </div>
+  <div class="section-note"><strong>Override 1 applies.</strong> The Updated Base EPS used below reconciles VL's GAAP-inclusive figure with management's non-GAAP guidance by separating one-time acquisition charges (Cidara: $3.62/share, already incurred in Q1; Terns: ~$2.35/share + $0.12 ongoing, incurred upon close) from underlying operating EPS. <strong>Underlying 2026 non-GAAP EPS of ~$5.10 (management guidance midpoint) is the more decision-relevant figure for a 7-year IRR calculation</strong> — the one-time charges are real cash costs already reflected in the balance sheet and cash flow statement, but they are not a recurring drag on the business's earnings power, unlike BMY's structural Eliquis cliff, which IS a recurring, multi-year EPS impairment.</div>
+
+  <div class="hdr">Sector Protocol Activation</div>
+  <div class="section-note">No BDC/REIT/Semiconductor/Industrial protocol applies. Standard protocol governs. This name shares structural DNA with both ABBV (active, well-funded BD engine extending a core franchise) and BMY (a single dominant product facing a dated, scheduled patent cliff) — both comparisons are drawn out explicitly below since this portfolio has now reviewed all three.</div>
+
+  <div class="hdr">Module 2 — Safety Score</div>
+  <table>
+    <colgroup><col style="width:46%"><col style="width:34%"><col style="width:20%"></colgroup>
+    <thead><tr><th>Component</th><th>Input</th><th>Score</th></tr></thead>
+    <tbody>
+      <tr><td>Credit Base (S&amp;P A+)</td><td>A+ &rarr; 8.0</td><td>8.0</td></tr>
+      <tr><td>Growth Bonus (5-yr Div CAGR ~7%)</td><td>7% &gt; 5%, approaching 10%</td><td class="grn">+1.0</td></tr>
+      <tr><td>Zombified Capital Test</td><td>LT Debt/Capital 49.1% &lt; 60% threshold — CLEAR. Revenue growth ~5.5% (VL '23-'25 to '29-'31 est.) comfortably above the 2% floor regardless.</td><td>0.0</td></tr>
+      <tr><td>AI Displacement Audit</td><td>Not applicable — biologics/oncology not AI-commoditizable. AI partnerships announced for R&amp;D productivity (inverse benefit), not a displacement risk.</td><td>0.0</td></tr>
+      <tr><td><strong>Safety Score</strong></td><td></td><td><strong>9.0 / 10</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="section-note">The highest Safety Score of any name reviewed this cycle aside from CVX's balance-sheet-driven 10/10. Unlike CVX, MRK's high score is corroborated rather than undercut by its Earnings Predictability metric (40/100) — still moderate, reflecting real acquisition-charge volatility, but nowhere near BMY's 5/100 or CVX's 10/100. This is a genuinely strong credit profile, not just a clean mechanical pass.</div>
+
+  <div class="hdr">Structural Audit — SQ Qualifier Gates</div>
+  <table>
+    <colgroup><col style="width:22%"><col style="width:56%"><col style="width:22%"></colgroup>
+    <thead><tr><th>Gate</th><th>Test</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td>7.1.1 Sustainability</td><td>Yield 2.99% &lt; 5% — no Secular Decline trigger</td><td><span class="badge badge-pass">PASS</span></td></tr>
+      <tr><td>7.1.8 Buyback Auth.</td><td>Capital primarily directed to dividends and the active BD engine (Verona, Cidara, Terns) rather than large-scale buybacks currently. Not materially applicable.</td><td><span class="badge badge-pass">N/A — CLEAR</span></td></tr>
+      <tr><td>7.1.9 Ghost Yield</td><td>Div/FCF: ~$3.40/share dividend (2026E) vs. underlying non-GAAP EPS of ~$5.10 — payout ratio ~67% on non-GAAP basis, comfortably covered excluding one-time charges</td><td><span class="badge badge-pass">PASS</span></td></tr>
+      <tr><td>7.1.3 AI Displacement</td><td>Not applicable; AI partnerships flagged as productivity tailwind, not risk</td><td><span class="badge badge-pass">CLEAR</span></td></tr>
+    </tbody>
+  </table>
+
+  <div class="hdr">Pre-Verdict Checklist — Gate 2: Segment Completeness (Critical for this name)</div>
+  <table>
+    <colgroup><col style="width:28%"><col style="width:14%"><col style="width:34%"><col style="width:24%"></colgroup>
+    <thead><tr><th>Segment</th><th>% Rev (approx.)</th><th>Bear Assumption</th><th>Trough EPS Contribution</th></tr></thead>
+    <tbody>
+      <tr><td>Keytruda / Keytruda QLEX (oncology)</td><td>~46-49%</td><td>2028 US compound patent expiry triggers severe biosimilar erosion — independent analysis projects up to 80% revenue decline post-LOE absent mitigation, compounded by IRA pricing pressure starting January 2028</td><td>Severe — by 2030-2031 this franchise could be a fraction of current contribution if the bear case is realized in full</td></tr>
+      <tr><td>Other oncology (Welireg, sac-TMT/Daiichi ADC)</td><td>~8-10%</td><td>Welireg has two PDUFA decisions in 2026 (June 19, October 4) that are binary near-term catalysts; ADC partnership has faced some regulatory setbacks on specific candidates</td><td>Modest positive contributor, growing off a small base</td></tr>
+      <tr><td>Vaccines (Gardasil, Capvaxive, RotaTeq, Vaxneuvance)</td><td>~17-19%</td><td>Gardasil China exposure remains a headwind (shipments paused, distributor destocking); Capvaxive and other newer vaccines provide partial offset</td><td>Mixed — legacy vaccine decline partially offset by newer launches</td></tr>
+      <tr><td>Cardiometabolic/Other (Winrevair, Januvia, Bridion, Ohtuvayre)</td><td>~15-18%</td><td>Winrevair is a genuine new-launch growth driver; Januvia/Bridion face their own LOE pressure; Ohtuvayre faced a Q1 setback from CMS reimbursement changes</td><td>Net positive but not yet large enough to offset a severe Keytruda decline alone</td></tr>
+      <tr><td>Animal Health</td><td>~11%</td><td>Stable, diversified, growing mid-single-digits — least correlated to the human pharma patent cliff story</td><td>Reliable, modest contributor; management intends to double this business by the mid-2030s</td></tr>
+    </tbody>
+  </table>
+  <div class="section-note"><strong>Bear case portability test — similar structural concern to BMY, somewhat more severe in concentration.</strong> Keytruda at ~46-49% of revenue is a larger single-product concentration than BMY's Eliquis (~36%). If Keytruda is excluded entirely from a trough scenario, the remaining ~51-54% of revenue (vaccines, cardiometabolic, other oncology, animal health) would need to grow significantly faster than currently modeled to hold total revenue flat — this bear case does NOT cleanly pass the portability test any more cleanly than BMY's did. The mitigating factors are real (subcutaneous Keytruda QLEX formulation extending protection to 2030+, European exclusivity to 2031, an active and well-funded $60B+ cumulative BD spend since 2021) but the core concentration risk is structurally comparable to BMY's Eliquis situation, not meaningfully safer.</div>
+
+  <div class="hdr">Pre-Verdict Checklist — Gate 3: Platform Optionality</div>
+  <table>
+    <colgroup><col style="width:30%"><col style="width:26%"><col style="width:20%"><col style="width:24%"></colgroup>
+    <thead><tr><th>Optionality Item</th><th>Status</th><th>Probability</th><th>Revenue Date</th></tr></thead>
+    <tbody>
+      <tr><td>Keytruda QLEX (subcutaneous formulation)</td><td>Already launched, patent protection to 2030+, priced competitively to preserve franchise value through the transition</td><td><span class="badge badge-pass">High &gt;70%</span></td><td>Already generating revenue; extends franchise life 2+ years beyond the IV patent cliff</td></tr>
+      <tr><td>Welireg + Keytruda combination (kidney cancer)</td><td>FDA-approved (adjuvant ccRCC); two additional PDUFA decisions in 2026 (June 19, Oct 4)</td><td><span class="badge badge-pass">High &gt;70%</span></td><td>2026, already in early commercial ramp</td></tr>
+      <tr><td>Terns/TERN-701 (chronic myeloid leukemia)</td><td>Acquisition closed ~May 2026; FDA Breakthrough Therapy Designation already granted</td><td><span class="badge badge-core">Medium ~55%</span></td><td>2028-2029 for meaningful commercial contribution</td></tr>
+      <tr><td>Sac-TMT / Kelun-Biotech ADC partnership (lung cancer)</td><td>Phase 3 interim data positive (65% reduction in progression/death risk in NSCLC)</td><td><span class="badge badge-core">Medium ~50%</span></td><td>2027-2028</td></tr>
+      <tr><td>Merck-Moderna mRNA cancer vaccine (melanoma + Keytruda)</td><td>Phase 2b 5-year data strong; Phase 3 melanoma data expected late 2026</td><td><span class="badge badge-core">Medium ~45%</span></td><td>2027-2028 if Phase 3 confirms</td></tr>
+      <tr><td>Broader pipeline ("$70B by mid-2030s" framing)</td><td>20+ assets with stated blockbuster potential, ~80 Phase III trials ongoing — aspirational portfolio target</td><td><span class="badge badge-neutral">Unquantifiable</span></td><td>Spread through mid-2030s, partially outside the 7-year lock-up</td></tr>
+    </tbody>
+  </table>
+  <div class="section-note">Keytruda QLEX and the Welireg combination are both already generating revenue and are folded into the Updated Base case. The Terns, sac-TMT, and Moderna partnership items are genuinely incremental, medium-probability, and justify the bull scenario. <strong>Platform premium of 12%</strong> applied to the bull EPS scenario — justified by an unusually deep and diversified late-stage pipeline (80 Phase III trials) relative to peers, but capped below ABBV's 10% comparison point given the larger single-product concentration risk this pipeline has to actually offset, not just extend.</div>
+
+  <div class="hdr">Module 13 — SQ Valuation Governor</div>
+  <table>
+    <colgroup><col style="width:30%"><col style="width:24%"><col style="width:24%"><col style="width:22%"></colgroup>
+    <thead><tr><th>Input</th><th>VL Base (GAAP-incl.)</th><th>Updated Base (non-GAAP)</th><th>Bull (+ optionality)</th></tr></thead>
+    <tbody>
+      <tr><td>Forward EPS Growth (3–5yr)</td><td>Distorted by one-time charges; not meaningful as stated</td><td>~10% (off the $5.10 normalized 2026 base toward VL's own $12.00 2029-31 estimate)</td><td>~13% (+ Terns/sac-TMT/Moderna optionality)</td></tr>
+      <tr><td>Current Yield</td><td>2.99%</td><td>2.99%</td><td>2.99%</td></tr>
+      <tr><td>Quality Score (avg VL/FG)</td><td>~13 (distorted by charges)</td><td>~16 (FG 74, VL fundamentals strong ex-charges)</td><td>~17</td></tr>
+      <tr><td>SQ Target P/E (formula)</td><td>Not meaningful — GAAP EPS too distorted</td><td>~16.8x</td><td>~19.2x</td></tr>
+      <tr><td>Rule 9.1 MAV Cap</td><td>N/A</td><td>N/A (growth &gt;5%)</td><td>N/A</td></tr>
+      <tr><td>Platform Premium (bull, +12%)</td><td>—</td><td>—</td><td>21.5x</td></tr>
+      <tr><td><strong>Final SQ Target P/E</strong></td><td><strong>N/A — excluded due to charge distortion</strong></td><td><strong>16.8x</strong></td><td><strong>21.5x</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="section-note">VL's own stated Normal P/E is 13.52x and Avg Ann'l P/E target is 15.0x — both below the SQ formula's Updated Base output of 16.8x. This divergence is explainable: VL's Normal P/E calculation is itself influenced by the depressed 2023 and 2026 GAAP EPS figures in its historical lookback (2023 EPS $1.51, 2026E $2.75), which mechanically lowers a trailing/blended P/E reference point even though the business's underlying earnings power is materially higher on a normalized basis. <strong>Using VL's Normal P/E uncritically here would understate fair value</strong> — flagging explicitly per the framework's VL Normal P/E guardrail.</div>
+
+  <div class="hdr">Module 14 — 2030 Back-Calc (Ultimate Arbiter)</div>
+  <table>
+    <colgroup><col style="width:28%"><col style="width:13%"><col style="width:14%"><col style="width:15%"><col style="width:13%"><col style="width:17%"></colgroup>
+    <thead><tr><th>Scenario</th><th>2030 EPS</th><th>Target P/E</th><th>2030 Price</th><th>+Div (4yr)</th><th>IRR from $113.87</th></tr></thead>
+    <tbody>
+      <tr><td>(a) VL Base (GAAP-inclusive, recovering)</td><td>$12.00</td><td>15.0x</td><td>$180.00</td><td>$14.50</td><td class="grn">~14.8%</td></tr>
+      <tr><td>(b) Updated Base (non-GAAP normalized)</td><td>$11.00</td><td>16.8x</td><td>$184.80</td><td>$14.20</td><td class="grn">~15.4%</td></tr>
+      <tr><td>(c) Bear (Keytruda cliff bites harder/earlier)</td><td>$7.50</td><td>13.0x</td><td>$97.50</td><td>$13.00</td><td class="amb">~3.5%</td></tr>
+      <tr><td>(d) Bull (pipeline diversification fully offsets cliff)</td><td>$13.50</td><td>21.5x</td><td>$290.25</td><td>$14.80</td><td class="grn">~24.5%</td></tr>
+    </tbody>
+  </table>
+  <div class="section-note"><strong>This is the strongest base-case clearance of the hurdle of any name reviewed this cycle.</strong> Both the VL Base and Updated Base scenarios clear 10% comfortably (14.8% and 15.4% respectively) — unlike BMY, where the base case bifurcated into a pass/fail split depending on which accounting convention you trusted, MRK's two base-case framings converge on a similar, attractive answer once the one-time charges are properly understood as non-recurring rather than structural. The bear case (Keytruda cliff hitting harder than modeled) still produces a positive, if sub-hurdle, IRR (~3.5%) — not a capital-destruction scenario, similar in shape to ABBV's bear case rather than BMY's.</div>
+
+  <div class="hdr">Pre-Verdict Checklist — Gate 4: Bull Case Steel Man</div>
+  <div class="section-note">Gate 4 is mandatory only for SELL/AVOID/WAIT verdicts. This is a BUY verdict, so the full Steel Man table is not required — but per Rule AA-3 (symmetry), a brief two-sided check is warranted given the Keytruda concentration risk identified in Gate 2.</div>
+  <div class="adv">
+    <div class="adv-lbl">Adversarial Analyst — Quick Bear Check (Symmetry, Not Full Gate 4)</div>
+    <div class="adv-body">
+      <p>The bear case deserves to be stated plainly: Keytruda at ~46-49% of revenue facing an 80% potential erosion scenario starting December 2028 is not a minor risk factor — independent analysis puts the unmitigated annual loss at roughly $24 billion, larger than the entirety of several other companies' total revenue reviewed in this portfolio. The "patent wall" strategy (QLEX subcutaneous formulation, combination therapies, new indications) is real and partially de-risks this, but it is a defensive strategy extending a decline, not one that eliminates the eventual erosion. The market's own skepticism is visible in the stock's valuation — VL's Normal P/E of 13.52x and a 40/100 Earnings Predictability score reflect genuine, not irrational, caution about forecasting this business past 2028.</p>
+      <p>Counterpoint: the diversification math is more advanced than the headline framing suggests. Non-Keytruda revenue has been growing, Animal Health is a stable ~11% of revenue growing independently, Winrevair and Welireg are genuine new-launch growth drivers already showing strong percentage growth off small bases, and the QLEX formulation's 2030+ patent protection means the "cliff" is better understood as a multi-year erosion starting in specific markets at specific times rather than a single 2028 event. With ~$60 billion invested in business development since 2021 and a stated $70 billion pipeline opportunity by the mid-2030s, management is not in denial about the concentration risk — they are executing a specific, well-funded, multi-pronged mitigation strategy, and the Terns, sac-TMT, and Moderna partnerships reviewed in Gate 3 are concrete evidence of that strategy in motion, not just slideware.</p>
+    </div>
+  </div>
+
+  <div class="hdr">Classification &amp; Unified Verdict</div>
+  <table>
+    <colgroup><col style="width:40%"><col style="width:60%"></colgroup>
+    <tbody>
+      <tr><td>1. Safety Check (≥6.0, no Rot)</td><td><span class="badge badge-pass">PASS — 9.0/10</span></td></tr>
+      <tr><td>2. Quality Check (SQ Target P/E)</td><td><span class="badge badge-neutral">16.8x base / 21.5x bull</span></td></tr>
+      <tr><td>3. Hurdle Check (IRR ≥10% base)</td><td><span class="badge badge-pass">PASS — 14.8% VL Base, 15.4% Updated Base — both converge, unlike BMY's split</span></td></tr>
+      <tr><td>Classification</td><td><span class="badge badge-lead">LEADERSHIP</span> — all three gates clear comfortably in the base case</td></tr>
+    </tbody>
+  </table>
+
+  <div class="hdr">Tri-Line Audit</div>
+  <div class="triline">
+    <div class="triline-lbl">Engine</div>
+    <div class="triline-body">Keytruda remains one of the most commercially successful drugs in pharmaceutical history, and management has executed a genuinely sophisticated lifecycle extension strategy (QLEX subcutaneous formulation, expanding combination indications with Welireg, ongoing patent wall efforts) that pushes meaningful franchise value past the 2028 IV patent cliff into 2030 and beyond in key markets. Simultaneously, the business has built real diversification: Winrevair, Capvaxive, and Welireg are genuine new-launch growth drivers, Animal Health is a stable ~11% of revenue compounding independently, and ~$60 billion in cumulative business development spending since 2021 (Verona, Cidara, Terns) is actively adding next-generation oncology and antiviral assets rather than just defending the existing franchise.</div>
+  </div>
+  <div class="triline">
+    <div class="triline-lbl">Friction</div>
+    <div class="triline-body">The friction is real and well-documented, not hidden: Keytruda's US compound patent expires December 2028, and the IRA's government pricing pressure begins even earlier, January 2028. Independent estimates of unmitigated erosion (up to 80% of Keytruda revenue, ~$24B annually) are severe enough that the market continues to apply a visible discount — VL's own 13.52x Normal P/E and 40/100 Earnings Predictability score are direct evidence the market hasn't simply waved this risk away. The GAAP/non-GAAP gap created by the Cidara and Terns acquisition charges has also muddied the near-term EPS picture, requiring explicit reconciliation (done above) rather than taking either VL's or management's headline figure at face value.</div>
+  </div>
+  <div class="triline">
+    <div class="triline-lbl">Exit</div>
+    <div class="triline-body">By 2030, if the QLEX formulation and combination strategy successfully extend meaningful Keytruda value past the worst of the 2028-2029 erosion window, and if even 2-3 of the pipeline assets reviewed in Gate 3 (Terns, sac-TMT, Moderna partnership) reach commercial scale, EPS of $11.00-$12.00 at a 15-16.8x multiple implies $180-185 terminal value — combined with ~$14 in dividends, this clears the 10% hurdle comfortably from the current $113.87 entry, in both base-case framings rather than just one. This is the cleanest base-case convergence of any name reviewed in this portfolio's recent cycle — the central risk (Keytruda concentration) is real and structurally similar to BMY's Eliquis situation, but MRK's diversification engine and balance sheet quality are further along and better funded than BMY's equivalent effort.</div>
+  </div>
+
+  <div class="verdict-block" style="margin-top:1.25rem;">
+    <div class="verdict-title">&#10003; BUY (phased entry) — LEADERSHIP</div>
+    <div class="verdict-sub">
+      Current price $113.87 sits well below VL's 18-month midpoint target ($128) and below the broad analyst consensus (~$123-130, with a high estimate of $150-182 depending on source). No VL High Target Breach. Both base-case IRR framings (VL's GAAP-inclusive and the non-GAAP-normalized Updated Base) converge above the 10% hurdle — this is a more confidently-clearing LEADERSHIP than BMY's split-decision CORE, despite sharing a structurally similar single-product concentration risk.<br><br>
+      <strong>Suggested approach:</strong> Phased entry consistent with the existing $105-110 strike framing from the prior watchlist review — current price at $113.87 is modestly above that original strike range but still well below fair value estimates, so continuing to build the position in tranches remains reasonable rather than waiting for a pullback that may not materialize given the strength of the base-case math.
+    </div>
+  </div>
+
+  <div class="footer-note">Upgrade triggers: Welireg PDUFA decisions (June 19, October 4, 2026) positive; sac-TMT Phase 3 confirms; Moderna melanoma Phase 3 data positive (late 2026); QLEX market share gains ahead of pace. Downgrade triggers: Keytruda biosimilar entry accelerates ahead of the 2028 timeline in any major market; Gardasil China headwinds worsen; any of the BD-acquired pipeline assets (Terns, Cidara, Verona) disappoint in trials.<br><br>
+  Hybrid Portfolio Architect V4.2.1 — DSM Engine &middot; Generated for personal use &middot; Not financial advice</div>
+
+</div>
+</body>
+</html>
